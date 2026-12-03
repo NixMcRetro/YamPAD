@@ -7,7 +7,7 @@
 
 <div align="center">
 
-[![Status](https://img.shields.io/badge/status-active-success.svg)]()
+![Status](https://img.shields.io/badge/status-active-success.svg)
 [![GitHub Issues](https://img.shields.io/github/issues/mattdibi/yampad.svg)](https://github.com/mattdibi/yampad/issues)
 [![GitHub Pull Requests](https://img.shields.io/github/issues-pr/mattdibi/yampad.svg)](https://github.com/mattdibi/yampad/pulls)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](/LICENSE)
@@ -24,12 +24,12 @@ The Yampad project is an open-source, [QMK (Quantum Mechanical Keyboard Firmware
 
 **Designer's bio**: [Mattia Dal Ben (aka u/TiaMaT102)](mailto:matthewdibi@gmail.com) obtained a master's degree in Electrical Engineering with a specialization in Computer Science at the University of Udine. Currently works as a Software Engineer in R&D department for a big IoT and Embedded Computers company.
 
-## Table of contents
+## Table of Contents
 
 - [Rationale](#rationale)
 - [Default Layout](#default-layout)
-- [Bill of materials](#bill-of-materials)
-- [Assembly guide](#assembly-guide)
+- [Bill of Materials](#bill-of-materials)
+- [Assembly Guide](#assembly-guide)
 - [Firmware](#firmware)
 
 ## Rationale
@@ -56,7 +56,7 @@ Features:
 - OLED 0.91" screen (optional).
 - Completely open-source.
 
-#### Useful links
+#### Useful Links
 
 - [YamPAD on Hackaday.io](https://hackaday.io/project/163491-yampad-feature-packed-open-source-macropad)
 
@@ -68,7 +68,7 @@ Features:
 <img src="img/FN.png" alt="Layer 3 Yampad" width="250"/>
 </p>
 
-## Bill of materials
+## Bill of Materials
 
 | Qty | Item                                  | Notes                                                                                          |
 | --- | ------------------------------------- | ---------------------------------------------------------------------------------------------- |
@@ -83,7 +83,7 @@ Features:
 | 1   | YamPAD PCB                            | [Order from PCBWay](https://www.pcbway.com/project/shareproject/YamPAD_mechanical_numpad.html) |
 | 5   | M3 screws                             |                                                                                                |
 
-## Assembly guide
+## Assembly Guide
 
 There's no wrong order for the YamPAD assembly with the exception of the Arduino/OLED/ResetButton. Here I will suggest an order because I found more comfortable to solder the components this way.
 
@@ -97,9 +97,9 @@ There's no wrong order for the YamPAD assembly with the exception of the Arduino
 8. Add the **OLED screen**
 9. Move to the firmware section and you should be set!
 
-### Assembly details
+### Assembly Details
 
-#### Step 1: WS2812 assembly
+#### Step 1: WS2812 Assembly
 
 <p align="left">The LEDs have a direction, this is indicated by a small cut out corner showing a triangle on the LED itself that must align with a corner indicated on the PCB as a visible corner angle. Top left on images below.</p>
 <p align="center">
@@ -108,14 +108,14 @@ There's no wrong order for the YamPAD assembly with the exception of the Arduino
 <img src="img/assembly/step1-c.jpg" alt="Step 1-c" width="250"/>
 </p>
 
-#### Step 2: Capacitors assembly
+#### Step 2: Capacitors Assembly
 
 <p align="center">
 <img src="img/assembly/step2-a.jpg" alt="Step 2-a" width="300"/>
 <img src="img/assembly/step2-b.jpg" alt="Step 2-b" width="300"/>
 </p>
 
-#### Step 3: Diodes assembly
+#### Step 3: Diodes Assembly
 
 <p align="left">The diodes have a direction, the side indicated by the line on the diode must align to the closed side of the shape on the PCB. Left on the three images below.</p>
 <p align="center">
@@ -124,26 +124,26 @@ There's no wrong order for the YamPAD assembly with the exception of the Arduino
 <img src="img/assembly/step3-c.jpg" alt="Step 3-c" width="250"/>
 </p>
 
-#### Step 4: Kailh PCB sockets assembly
+#### Step 4: Kailh PCB Sockets Assembly
 
 <p align="center">
 <img src="img/assembly/step4-a.jpg" alt="Step 4-a" width="300"/>
 <img src="img/assembly/step4-b.jpg" alt="Step 4-b" width="300"/>
 </p>
 
-#### Step 5: Reset switch
+#### Step 5: Reset Switch
 
 <p align="center">
 <img src="img/assembly/step5.jpg" alt="Step 5" width="300"/>
 </p>
 
-#### Step 6: Electrical tape
+#### Step 6: Electrical Tape
 
 <p align="center">
 <img src="img/assembly/step6.jpg" alt="Step 6" width="300"/>
 </p>
 
-#### Step 7: Arduino assembly
+#### Step 7: Arduino Assembly
 
 <p align="center">
 <img src="img/assembly/step7-a.jpg" alt="Step 7-a" width="300"/>
@@ -166,7 +166,7 @@ make yampad:default:flash
 
 See the [build environment setup](https://docs.qmk.fm/#/getting_started_build_tools) and the [make instructions](https://docs.qmk.fm/#/getting_started_make_guide) for more information. Brand new to QMK? Start with our [Complete Newbs Guide](https://docs.qmk.fm/#/newbs).
 
-#### Pre-built
+#### Pre-Built
 
 I also added a pre-built .HEX file in the 'firmware/' folder [here](https://github.com/mattdibi/yampad/tree/master/firmware) to test the electronics.
 

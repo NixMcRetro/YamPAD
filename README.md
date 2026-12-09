@@ -194,3 +194,16 @@ If you've read this far and found something useful, please consider donating to 
 <p align="center">
 <a href="https://www.paypal.me/MattiaDalBen"><img src="img/donate-button.jpeg" alt="Donate button" width=300/></a>
 </p>
+
+## Preservation Note
+
+This fork preserves Mattia Dal Ben's original YamPAD project. The original documentation, attribution, donation links, and [MIT licence](LICENSE) are retained.
+
+Local preserved resources:
+
+- [Firmware files](firmware/), including [VIA support files](firmware/via_support/)
+- [PCB files](pcb/)
+- [Case files](case/) and [acrylic case gallery](img/acrylic_case/)
+- [Original upstream repository](https://github.com/mattdibi/yampad)
+
+For new builds, consult the [current QMK documentation](https://docs.qmk.fm/). The historical build commands and pre-built firmware above are retained for reference, not a guarantee of compatibility with current QMK or VIA versions. This fork does not introduce a new hardware or firmware revision.

@@ -152,6 +152,9 @@ There's no wrong order for the YamPAD assembly with the exception of the Arduino
 
 ## Firmware
 
+- **Default firmware.** Open [YamPAD in QMK Configurator](https://config.qmk.fm/#/yampad/LAYOUT) and select **Compile** to build and download the default firmware in your browser.
+- **VIA firmware.** Find `yampad_via.hex` on the [official VIA Firmware Downloads page](https://www.caniusevia.com/docs/download_firmware/) for a ready-to-flash build.
+
 The firmware is available through [QMK firmware repository](https://github.com/qmk/qmk_firmware/tree/master/keyboards/yampad). Make example for this keyboard (after setting up your build environment):
 
 ```sh
@@ -166,15 +169,7 @@ make yampad:default:flash
 
 See the [build environment setup](https://docs.qmk.fm/#/getting_started_build_tools) and the [make instructions](https://docs.qmk.fm/#/getting_started_make_guide) for more information. Brand new to QMK? Start with our [Complete Newbs Guide](https://docs.qmk.fm/#/newbs).
 
-#### Pre-Built
-
-> **Preservation note from this fork** - The default and VIA HEX files are historical QMK builds. The exact source revisions and build settings for these two files have yet to be verified. For a new build, start with the [QMK build guide](https://docs.qmk.fm/getting_started_build_tools) and retain the source revision, keymap, and configuration you use.
-
-I also added a pre-built .HEX file in the 'firmware/' folder [here](https://github.com/mattdibi/yampad/tree/master/firmware) to test the electronics.
-
-#### Via Support
-
-I also added a porting to via .HEX file in the 'firmware/via_support' folder [here](https://github.com/mattdibi/yampad/tree/master/firmware/via_support) to load use .json file in via apps.
+The [historical VIA layout definition](firmware/via_support/Yampad.json) is available for compatible VIA firmware.
 
 #### Stacked Acrylic Case
 
@@ -207,9 +202,9 @@ In [QMK revision `9d235d4`](https://github.com/qmk/qmk_firmware/tree/9d235d4fc5c
 
 ### Preserved Resources
 
-- [Firmware files](firmware/), including [VIA support files](firmware/via_support/)
+- [Historical VIA layout definition](firmware/via_support/Yampad.json)
 - [PCB files](pcb/)
 - [Case files](case/) and [acrylic case gallery](img/acrylic_case/)
 - [Original upstream repository](https://github.com/mattdibi/yampad)
 
-For new builds, consult the [current QMK documentation](https://docs.qmk.fm/). The historical build commands and pre-built firmware above are retained for reference, not a guarantee of compatibility with current QMK or VIA versions. This fork does not introduce a new hardware or firmware revision.
+For new builds, consult the [current QMK documentation](https://docs.qmk.fm/). The historical HEX files are preserved in the repository’s Git history. This fork does not introduce a new hardware or firmware revision.

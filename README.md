@@ -168,6 +168,8 @@ See the [build environment setup](https://docs.qmk.fm/#/getting_started_build_to
 
 #### Pre-Built
 
+> **Preservation note from this fork** - The default and VIA HEX files are historical QMK builds. The exact source revisions and build settings for these two files have yet to be verified. QMK components carry their own licences. For a new build, start with the [QMK build guide](https://docs.qmk.fm/getting_started_build_tools) and retain the source revision, keymap, and configuration you use.
+
 I also added a pre-built .HEX file in the 'firmware/' folder [here](https://github.com/mattdibi/yampad/tree/master/firmware) to test the electronics.
 
 #### Via Support

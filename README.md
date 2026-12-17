@@ -168,7 +168,7 @@ See the [build environment setup](https://docs.qmk.fm/#/getting_started_build_to
 
 #### Pre-Built
 
-> **Preservation note from this fork** - The default and VIA HEX files are historical QMK builds. The exact source revisions and build settings for these two files have yet to be verified. QMK components carry their own licences. For a new build, start with the [QMK build guide](https://docs.qmk.fm/getting_started_build_tools) and retain the source revision, keymap, and configuration you use.
+> **Preservation note from this fork** - The default and VIA HEX files are historical QMK builds. The exact source revisions and build settings for these two files have yet to be verified. For a new build, start with the [QMK build guide](https://docs.qmk.fm/getting_started_build_tools) and retain the source revision, keymap, and configuration you use.
 
 I also added a pre-built .HEX file in the 'firmware/' folder [here](https://github.com/mattdibi/yampad/tree/master/firmware) to test the electronics.
 
@@ -201,7 +201,11 @@ If you've read this far and found something useful, please consider donating to 
 
 This fork preserves Mattia Dal Ben's original YamPAD project. The original documentation, attribution, donation links, and [MIT licence](LICENSE) are retained.
 
-Local preserved resources:
+### Firmware Licences
+
+In [QMK revision `9d235d4`](https://github.com/qmk/qmk_firmware/tree/9d235d4fc5c34f372b0c393f41686b5ef4f8dc13/keyboards/yampad), Mattia Dal Ben's [default](https://github.com/qmk/qmk_firmware/blob/9d235d4fc5c34f372b0c393f41686b5ef4f8dc13/keyboards/yampad/keymaps/default/keymap.c) and [VIA](https://github.com/qmk/qmk_firmware/blob/9d235d4fc5c34f372b0c393f41686b5ef4f8dc13/keyboards/yampad/keymaps/via/keymap.c) keymaps carry MIT notices. The [QMK core file `quantum.c`](https://github.com/qmk/qmk_firmware/blob/9d235d4fc5c34f372b0c393f41686b5ef4f8dc13/quantum/quantum.c) carries GPL-2.0-or-later terms. The exact QMK revision used for either HEX file remains unverified.
+
+### Preserved Resources
 
 - [Firmware files](firmware/), including [VIA support files](firmware/via_support/)
 - [PCB files](pcb/)
